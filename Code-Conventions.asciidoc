@@ -1,2 +1,23 @@
-This is where the code conventions recommended by the EE4J PMC will be put
+= General Recommendations
 
+The EE4J PMC recommends following http://www.oracle.com/technetwork/java/codeconventions-150003.pdf[Sun's Java Code Conventions] which covers filenames, file organization, indentation, comments, declarations, statements, white space, naming conventions, and programming practices. All code written for EE4J projects should follow these conventions except as noted below. 
+
+=== Section 3.1.1 Beginning Comments
+
+Refer to the https://www.eclipse.org/projects/handbook/#ip-copyright-headers[Copyright Headers] section of the Eclipse Project Handbook.
+
+=== Section 4 Indentation
+
+* Spaces only
+* Indentation size 4 spaces
+* Maximum line width 160
+* Maximum width for comments 120
+* No indent of Javadoc tags
+* No newline after @param tags
+
+=== Section 9 Naming Conventions
+
+* Avoid cryptic variable name abbreviations like c, ta, rx, ct, with the exception of the well established i and j in loops
+
+* Avoid variable names like ret, rvalue, result etc for variables that are returned from methods. +
+Instead, the should be named after what they actually return.
