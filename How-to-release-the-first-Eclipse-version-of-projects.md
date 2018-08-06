@@ -1,5 +1,24 @@
-This is a HOWTO guide for releasing the first Eclipse version of projects after transfering them from Java EE. This process consists of 2 steps: Submitting and passing the release review and Releasing project artifact to 
-Maven Central.
+This is a HOWTO guide for releasing the first Eclipse version of projects after transfering them from Java EE. 
+
+## General Workflow
+
+1. Release all projects to OSSRH staging repository. Instructions are below.
+
+2. Apply for release reviews. Instructions are below.
+
+3. When all components are deployed, simultaneous release review will happen.
+
+4. After passing all CTS/TCK tests, all components will be released to Maven Central.
+
+## Releasing a Maven Artifact
+
+1. Create CI/CD release pipeline. Releasing Maven artifacts from EE4J projects must be done using CI/CD pipelines (Maven Nexus plugin). Each EE4J project has OSSRH account associated with it. Maven Nexus plugin must be configured to use the project's OSSRH account. [This article](https://github.com/eclipse-ee4j/jsonp/wiki/JSONP-release-job) described a release job used in JSONP project. Use it as reference or create your version of the release job.
+
+2. Make sure that Eclipse project account has write access on OSSRH to Maven groups it's releasing to. In case of the first release it doesn't. Create a bug in BugZilla listing artifacts you want to deploy and let Eclipse webmaster handle it. See [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=530304) for reference.
+
+3. If components depend on other EE4J components, make sure that the latest deployed to OSSRH staging repository versions are used.
+
+4. Release all components to OSSRH staging repository. We are using EE4J_8 branch for the first Jakarta EE release. The released version should be the project's next version after the Java EE release. For example, it should be version 1.0.1 if the last version released by Oracle is 1.0.
 
 ## Release Review
 
@@ -34,9 +53,3 @@ Thanks,
 ```
 
 11. At some point during the process the tracking bug will be created by the Eclipse Foundation. Use to track release review status and provide all information requested by the Eclipse.
-
-## Releasing Maven Artifact
-
-Releasing Maven artifacts from EE4J projects must be done using CI/CD pipelines (Maven Nexus plugin). TODO link to sample configuration. 
-
-Before the release make sure that Eclipse project account used to deploy artifacts to OSSRH has right to deploy to Maven groups your artifact belongs to. In case of the first release it doesn't. Create a bug in BugZilla listing artifacts you want to deploy and let Eclipse webmaster handle it.
