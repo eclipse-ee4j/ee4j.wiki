@@ -5,7 +5,7 @@
 | Eclipse Project for JAF | [jaf](https://github.com/eclipse-ee4j/jaf) |
 | Eclipse Project for JASPIC | [jaspic](https://github.com/eclipse-ee4j/jaspic) |
 | Eclipse Project for JavaMail | [javamail](https://github.com/eclipse-ee4j/javamail) |
-| Eclipse Project for JAX-RS | [jaxrs-api](https://github.com/eclipse-ee4j/jaxrs-api) |
+| Eclipse Project for JAX-RS | [jaxrs-api](https://github.com/eclipse-ee4j/jaxrs-api) | 2.1.1 | Yes | Yes |
 | Eclipse Project for JAX-WS | jax-ws-api |
 |                            | jws-api |
 |                            | saaj-api |
