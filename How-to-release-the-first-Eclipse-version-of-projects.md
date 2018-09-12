@@ -24,7 +24,7 @@ This is a HOWTO guide for releasing the first Eclipse version of projects after 
 
 ## Release Review
 
-1. Make sure project contains NOTICE, LICENSE and CONTRIBUTING files in the repository root. Use [Legal Document Generator](https://www.eclipse.org/projects/tools/documentation.php?id=modeling.mmt.qvt-oml) to generate these files if needed.
+1. Make sure project contains NOTICE, LICENSE and CONTRIBUTING files in the repository root. Use [Legal Document Generator](https://www.eclipse.org/projects/tools/documentation.php?id=ee4j) to generate these files if needed.
 
 2. Send an email to project’s mailing list to inform committers about this release and make sure that there are no objections. This email should contain general information about the release and a version number.
 
