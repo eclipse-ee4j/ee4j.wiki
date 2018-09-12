@@ -18,7 +18,7 @@ This is a HOWTO guide for releasing the first Eclipse version of projects after 
 
 4. If components depend on other EE4J components, make sure that the latest deployed to OSSRH staging repository versions are used.
 
-5. We are using EE4J_8 branch for the first Jakarta EE release. The released version should be the project's next version after the Java EE release. For example, it should be version 1.0.1 if the last version released by Oracle is 1.0.
+5. EE4J_8 branch must be used for the first Jakarta EE release. The released version should be the project's next version after the Java EE release. For example, it should be version 1.0.1 if the last version released by Oracle is 1.0.
 
 6. Release to OSSRH staging repository.
 
