@@ -10,7 +10,7 @@ This is a HOWTO guide for releasing the first Eclipse version of projects after 
 
 ## Releasing a Maven Artifact
 
-1. Create CI/CD release pipeline. Releasing Maven artifacts from EE4J projects must be done using CI/CD pipelines (Maven Nexus plugin). Each EE4J project has OSSRH account associated with it. Maven Nexus plugin must be configured to use the project's OSSRH account. [This article](https://github.com/eclipse-ee4j/jsonp/wiki/JSONP-release-job) described a release job used in JSONP project. Use it as reference or create your version of the release job.
+1. Create CI/CD release pipeline. Releasing Maven artifacts from EE4J projects must be done using CI/CD pipelines (Maven Nexus plugin). Each EE4J project has [OSSRH](https://central.sonatype.org/pages/ossrh-guide.html) account associated with it. Maven Nexus plugin must be configured to use the project's OSSRH account. [This article](https://github.com/eclipse-ee4j/jsonp/wiki/JSONP-release-job) described a release job used in JSONP project. Use it as reference or create your version of the release job.
 
 2. Make sure that Eclipse project account has write access on OSSRH to Maven groups it's releasing to. In case of the first release it doesn't. Create a bug in BugZilla listing artifacts you want to deploy and let Eclipse webmaster handle it. See [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=530304) for reference.
 
