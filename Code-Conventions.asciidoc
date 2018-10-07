@@ -21,3 +21,11 @@ Refer to the https://www.eclipse.org/projects/handbook/#ip-copyright-headers[Cop
 
 * Avoid variable names like ret, rvalue, result etc for variables that are returned from methods. +
 Instead, the should be named after what they actually return.
+
+== IDE Configuration
+
+See this directory of configuration for various IDEs:
+
+ - https://github.com/eclipse-ee4j/ee4j/tree/master/codestyle
+
+If you have the correct configuration for any IDEs not listed, PRs are very welcome.
